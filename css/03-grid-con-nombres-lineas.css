@@ -1,0 +1,32 @@
+@import url(style.css);
+
+.grid-con-nombres-lineas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+
+  grid-template-columns: [Columna1] 1fr [Columna2] 1fr [Columna3] 1fr [Columna4] 1fr [Columna5] 1fr;
+  grid-template-rows: [Fila1] 1fr [Fila2] 1fr [Fila3] 1fr [Fila4] 1fr [Fila5] 1fr;
+}
+
+.item:nth-child(3){
+  display: flex;
+  background-color: darkred;
+  grid-row: Fila1 / Fila5;
+  grid-column: Columna2 / Columna4;
+  justify-content: center;
+  align-items: center;
+  color: azure;
+  font-size: 24px;
+}
+
+.item:nth-child(6) {
+  display: flex;
+  background-color: steelblue;
+  grid-row: Fila1 / Fila5;
+  grid-column: Columna4 / Columna6;
+  justify-content: center;
+  align-items: center;
+  color: azure;
+  font-size: 24px;
+}

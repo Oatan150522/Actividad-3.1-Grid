@@ -1,0 +1,8 @@
+@import url(style.css);
+
+.grid-explicita{
+  display: grid;
+  grid-template-columns: 200px repeat(6, 1fr);
+  grid-template-rows:repeat(3, fr);
+}
+

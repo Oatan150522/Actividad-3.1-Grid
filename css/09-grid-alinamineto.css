@@ -1,0 +1,22 @@
+@import url(style.css);
+
+.grid-alinamineto{
+  display: grid;
+  grid-template-rows:repeat(2,200px) ;
+  grid-template-columns: repeat(3, 200px);
+  justify-items: stretch;
+  justify-items: start;
+  justify-items: end;
+  justify-items: center; 
+
+  align-items: stretch;
+  align-items: start;
+  align-items: end;
+  align-items: center;
+}        
+
+.item:nth-child(2){
+  background-color: aqua;
+  align-self: start;
+  justify-self:end ;
+}

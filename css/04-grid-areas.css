@@ -1,0 +1,62 @@
+@import url(style.css);
+
+.grid-con-areas{
+  display: grid;
+  grid-template-rows: repeat(20, 1fr);
+  grid-template-columns: repeat(20, 1fr);
+  grid-template-areas: ". . . . . . . . . . . . . . . . . . . ."
+                        ". . . . . . . . . . . . . . . . . . . ."
+                        ". . . . . . ojo1 . . . . . ojo2. . . . . . ."
+                        ". . . . . . ojo1 . . . . . ojo2 . . . . . . ."
+                        ". . . . . . ojo1 . . . . . ojo2 . . . . . . ."
+                        ". . . . . . ojo1 . . . . . ojo2 . . . . . . ."
+                        ". . . . . . ojo1 . . . . . ojo2 . . . . . . ."
+                        ". . . . . . ojo1 . . . . . ojo2 . . . . . . ."
+                        ". . . . . . . . . . . . . . . . . . . ."
+                        ". . . . . . . . . . . . . . . . . . . ."
+                        ". . . . . . . . . . . . . . . . . . . ."
+                        ". . . boca1 . . . . . . . . . . . boca2 . . . ."
+                        ". . . boca1 . . . . . . . . . . . boca2 . . . ."
+                        ". . . . boca3 . . . . . . . . . boca4 . . . . ."
+                        ". . . . boca3 . . . . . . . . . boca4 . . . . ."
+                        ". . . . . boca5 boca5 boca5 boca5 boca5 boca5 boca5 boca5 boca5 . . . . . ."
+                        ". . . . . boca5 boca5 boca5 boca5 boca5 boca5 boca5 boca5 boca5 . . . . . . "
+                        ". . . . . . . . . . . . . . . . . . . ."
+                        ". . . . . . . . . . . . . . . . . . . ."
+                        ". . . . . . . . . . . . . . . . . . . .";
+}
+
+.ojo1{
+  grid-area: ojo1;
+  background-color: aliceblue;
+}
+
+.ojo2 {
+  grid-area: ojo2;
+  background-color: aliceblue;
+}
+
+.boca1{
+  grid-area: boca1;
+  background-color: aliceblue;
+}
+
+.boca2{
+  grid-area: boca2;
+  background-color: aliceblue;
+}
+
+.boca3{
+  grid-area: boca3;
+  background-color: aliceblue;
+}
+
+.boca4{
+  grid-area: boca4;
+  background-color: aliceblue;
+}
+
+.boca5{
+  grid-area: boca5;
+  background-color: aliceblue;
+}
